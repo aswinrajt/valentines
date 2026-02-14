@@ -1,6 +1,7 @@
 {
   "name": "valentines",
   "version": "0.1.0",
+  "author": "aswin",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",

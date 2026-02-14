@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     "valentine's day game",
     "proposal game",
   ],
+  authors: [{ name: "aswin" }],
 };
 
 export default function RootLayout({

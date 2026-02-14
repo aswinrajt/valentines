@@ -24,9 +24,8 @@ export default function TextFooter() {
       </h1>
 
       {/* Copyright */}
-      <p className="absolute bottom-5 right-5 text-white text-sm opacity-15 hover:opacity-50">
-        © {new Date().getFullYear()}{" "}
-        <Link href="https://visibait.com">visibait.com</Link>
+      <p className="absolute bottom-5 right-5 text-white text-xs opacity-30 hover:opacity-100 transition-opacity">
+        © {new Date().getFullYear()} aswin
       </p>
     </>
   );
